@@ -11,3 +11,9 @@ Business Homework
 - [ProjectLibre Schedule](files/mcthuggets_schedule.pdf)
 - [Test Plan](files/mcthuggets_test_plan.pdf)
 - [Snapshot of Google Drive](files/mcthuggets_gdrive.zip)
+
+### Presentations ###
+
+- [Design Review 1](files/design_review1.pdf)
+- [Design Review 2](files/design_review2.pdf)
+- [Design Review 3](files/design_review3.pdf)
