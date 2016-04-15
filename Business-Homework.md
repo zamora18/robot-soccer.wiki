@@ -10,6 +10,7 @@ Business Homework
 - [Schedule Task List](files/mcthuggets_schedule_task_list.pdf)
 - [ProjectLibre Schedule](files/mcthuggets_schedule.pdf)
 - [Test Plan](files/mcthuggets_test_plan.pdf)
+- [Final Report](files/mcthuggets_final.pdf)
 - [Snapshot of Google Drive](files/mcthuggets_gdrive.zip)
 
 ### Presentations ###
