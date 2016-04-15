@@ -43,3 +43,4 @@ Robot Soccer Considerations
 1. Think about using UDP instead of TCP (especially for the camera server stuff that your vision node subscribes to). That way, you can drop frames just fine and won't have too much latency. TCP buffers and wants you to have *every* detail, thus creating lag if you get behind.
 2. Use the Gazebo simulator.
 3. The `Command Center` helped immensely. Use it, or build something like it. Having a way to control the game (i.e., press `spacebar` to have the robots go back to their home positions) is super nice because you don't have to interact with the robots physically during competitions. It makes it look really clean at the final competition.
+4. Use `bash` scripts and other tools to setup your environment correctly. That way, you can simply type in commands into the terminal to kick off big tasks for you. See the `scripts/` directory for more ideas.
