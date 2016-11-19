@@ -36,7 +36,7 @@ Robot Soccer Considerations
 1. Get started early. There will be lots of problems and you will need lots of time to get it right.
 2. Try to spend all your money (i.e., don't be afraid of redoing something to make it better).
 3. Clean wiring prevents shorts and other crazy problems. That's why we went with vector boards at first, and then created PCBs from those.
-4. The First Order used Solid Works to build there robot in assembly view. It was pretty nice. But SVGs, laser cutters, and acrylic win championships. :wink:
+4. [The First Order](https://github.com/snydergo/RobotSoccer_TheFirstOrder) used SolidWorks to build their robot in assembly view. It was pretty nice. But SVGs, laser cutters, and acrylic win championships. :wink:
 
 ## Miscellaneous ##
 
